@@ -18,7 +18,7 @@
       ).href;
       await import("./app.js?v=22");
     </script>
-  </head>
+  <style>.tour-language{position:fixed;top:max(.55rem,env(safe-area-inset-top));right:max(.7rem,env(safe-area-inset-right));display:flex;gap:.2rem;z-index:1000;padding:.15rem .25rem;background:#201e1aeb;border:1px solid #c9c0ab77;border-radius:.3rem}.tour-language a{color:#fff8e8;font:500 .78rem/1.35 system-ui,sans-serif;padding:.42rem .45rem;text-decoration:none}.tour-language a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:.2em}.tour-language a:focus-visible{outline:2px solid white}@media(max-width:580px){.tour-language a{padding:.35rem .3rem;font-size:.72rem}}body:has(.portada[hidden]) .tour-language{display:none}</style></head>
   <body>
     <div class="escena">
       <model-viewer
@@ -113,6 +113,7 @@
     <main class="relato" id="relato" aria-label="Recorrido narrado"></main>
 
     <div class="portada" id="portada" role="dialog" aria-label="Entrada al recorrido">
+      <nav class="tour-language" aria-label="Idioma del recorrido"><a href="./index.html" lang="es" hreflang="es" aria-current="page">Español</a><a href="./index-en.html" lang="en" hreflang="en">English</a><a href="./index-de.html" lang="de" hreflang="de">Deutsch</a></nav>
       <div class="portada-marco">
         <p class="sobrelinea">Museo BASA (Colección de las Américas de Bonn)</p>
         <h1>Paisajes<br />en transformación</h1>
